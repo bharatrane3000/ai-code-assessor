@@ -1,0 +1,27 @@
+{
+  "name": "omnicode-ai",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "OmniCode AI — Universal Multi-Language Code Assessment, Security & Refactoring Studio",
+  "scripts": {
+    "dev": "concurrently \"node backend/server.js\" \"vite\"",
+    "build": "vite build",
+    "start": "node backend/server.js",
+    "test": "node --test backend/tests/*.test.js && python -m unittest discover -s backend/tests -p \"test_*.py\""
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "lucide-react": "^0.511.0",
+    "typescript": "^5.8.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.4",
+    "@vitejs/plugin-react": "^4.4.1",
+    "concurrently": "^9.1.2",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "tailwindcss": "^4.1.4",
+    "vite": "^6.3.2"
+  }
+}
